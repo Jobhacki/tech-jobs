@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>27,965</h3><sub>open tech and software jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>27,928</h3><sub>open tech and software jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 08:18 UTC</sub>
+<sub>Snapshot 2026-12-02 12:18 UTC</sub>
 
 </div>
 
@@ -50,11 +50,16 @@ For software engineers, IT specialists, and security professionals, this list is
 
 ## Open jobs
 
-**27,965 open tech and software jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 08:18 UTC.** Apply links go to the employer's career page or hiring system.
+**27,928 open tech and software jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 12:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Firmware Engineer | Emerson Electric | Shakopee, MN, United States |  | 2026-12-02 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014383) |
+| Full-Stack Developer (Lab Infra Automation) | delartech | Menlo Park, CA, US |  | 2026-12-02 | [Apply](https://boards.greenhouse.io/delartech/jobs/4759946005?gh_jid=4759946005) |
+| Java Developer | City of New York | New York City, NY, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179481) |
+| Senior Director, IT Support | City of New York | New York City, NY, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017180036) |
+| Desktop Support Engineer, Family Justice Center | City of New York | New York City, NY, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017180166) |
 | Senior Software Engineer, Salesforce | fictiv | Oakland, CA Office |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8906050002) |
 | Senior Software Engineer, NetSuite | fictiv | Oakland, CA Office |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8906016002) |
 | Senior Contentful Website Developer | Trupanion | Seattle, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Trupanion1/744000164688644) |
@@ -72,15 +77,36 @@ For software engineers, IT specialists, and security professionals, this list is
 | Security Operations Analyst | Cerebras | Sunnyvale, CA | $110.5k-139.75k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/cerebras/197ab2bf-2079-4487-aacb-9ebca2848318) |
 | Physical Security Operations Lead | Cerebras | Sunnyvale, CA | $144.5k-182.75k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/cerebras/ecdcc8a6-5b2c-4733-bb14-08e8b704d7cc) |
 | IT Support Analyst | apex-technology-inc | Los Angeles | $85k-105k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/ac2f2a43-1573-47ba-aef8-b34e37c1f5d7) |
+| Network Administrator | Pilgrim's | Carrollton, GA, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/pilgrims/job/oMpUAfwp) |
+| Software Engineer IV (Web/Database Development) | ActioNet | Germantown, MD, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/actionet/job/o2O9Bfwk) |
+| Software Engineer IV | ActioNet | Germantown, MD, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/actionet/job/oTO9Bfwb) |
+| Software Engineer III | ActioNet | Germantown, MD, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/actionet/job/oDO9BfwV) |
+| Full Stack Engineer (AI Platform) | Zions Bank | Midvale, UT, US |  | 2026-12-01 | [Apply](https://zionsbancorp.taleo.net/careersection/joinexternalmobile/jobdetail.ftl?job=072272&lang=en) |
+| Senior Advanced Embedded Software Engineer | Honeywell | Duluth, GA, United States |  | 2026-12-01 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162751) |
+| Identity Security Engineer | American Tower | Cary, NC, United States |  | 2026-12-01 | [Apply](https://hdsn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2896) |
+| Software Engineering, Team Manager | Pearson | United States |  | 2026-12-01 | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26271) |
+| ServiceNow Scoped / Custom Application Developer | HEXAWARE | United States |  | 2026-12-01 | [Apply](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/711548) |
+| ServiceNow Scoped / Custom Application Developer | HEXAWARE | United States |  | 2026-12-01 | [Apply](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/711275) |
+| Full Stack Java Developer | Navy Federal | Vienna, VA, United States |  | 2026-12-01 | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/34212) |
+| Sr. Firmware Engineer | Vertiv | Delaware, OH, United States |  | 2026-12-01 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286699) |
+| HPC Platform Engineer | Ford Motor Company | Dearborn, MI, United States |  | 2026-12-01 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75134) |
+| Senior Software Engineer | Ford Motor Company | Dearborn, MI, United States |  | 2026-12-01 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75126) |
+| Software Engineer | Ford Motor Company | Dearborn, MI, United States |  | 2026-12-01 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75137) |
+| Software Developer 3 | Oracle | Nashville, TN, United States |  | 2026-12-01 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352228) |
+| Software Developer 3 | Oracle | Seattle, WA, United States |  | 2026-12-01 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352220) |
+| Security Engineer 4 | Oracle | Austin, TX, United States |  | 2026-12-01 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352212) |
+| Lead Software Engineer | Endurion | CHARLESTON, SC, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3b0a67a7-b09e-4b87-a13d-577abd69f772&ccId=19000101_000001&jobId=599520&lang=en_US&source=CC2) |
+| Event IT Technician | National Western Center | Denver, Colorado, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/17E94D743C) |
+| Desktop Specialist I - IT Support Services | cambiahealth | Beaverton, OR |  | 2026-12-01 | [Apply](https://cambiahealth.wd504.myworkdayjobs.com/en-US/external/job/Beaverton-OR/Desktop-Specialist-I---IT-Support-Services_R-6847) |
+| Power Platform Developer/Copilot Subject Matter Expert (SME) | truetandem | Remote | $135k-155k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/truetandem/13d6065a-d029-4bbd-a7e9-e0cb70e1a08f) |
+| Cyber Security Project Engineer | Fantom | Chantilly, VA |  | 2026-12-01 | [Apply](https://jobs.lever.co/fantom-corporation/0f0bc1dc-b55c-473a-9a49-d2305bc2545f) |
 | IT Technician II | Barlean's Organic Oils, LLC | Ferndale, WA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702975) |
-| IT Technician | ADP employer 2ca8640b | Orchard Park, NY, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ca8640b-b391-4461-8f9f-1cadbfceedda&ccId=19000101_000001&jobId=557722&lang=en_US&source=CC2) |
-| Senior Web Developer | CesiumAstro | Austin, TX |  | 2026-12-01 | [Apply](https://jobs.lever.co/CesiumAstro/58ae465c-45dc-4292-94e3-1b3e5388a3c2) |
-| Security Engineer - Incident Management | Spotify | New York, NY |  | 2026-12-01 | [Apply](https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86) |
 | Flight Software Engineer | momentus | San Jose, CA, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/momentus/jobs/6277107004) |
 | Senior Software Engineer (Contingent) | Mile Two, LLC | Dayton, OH |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698417) |
 | Sr. Software Engineer, Ads Serving | SpaceX | Palo Alto, CA |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/spacex/jobs/8967960002?gh_jid=8967960002) |
 | Sr. GNC Software Engineer (Starship) | SpaceX | Starbase, TX |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/spacex/jobs/8967954002?gh_jid=8967954002) |
 | Software Engineer, Ads Serving | SpaceX | Palo Alto, CA |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/spacex/jobs/8967956002?gh_jid=8967956002) |
+| Software Engineer, Agentic Discovery | octantbio | Emeryville, California, United States |  | 2026-12-01 | [Apply](https://www.octant.bio/jobs?gh_jid=6277072004) |
 | Senior Enterprise Data Governance Platform Engineer | coupang | Mountain View, USA; Seattle, USA |  | 2026-12-01 | [Apply](https://www.coupang.jobs/en/jobs/?gh_jid=8416336) |
 | Senior Systems Administrator/IT Generalist | amca | El Segundo |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/amca/jobs/4530062009) |
 | Software Engineer II, Fullstack (Zero to One Labs) | Affirm | Remote US |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8207833003) |
@@ -179,32 +205,6 @@ For software engineers, IT specialists, and security professionals, this list is
 | Senior Application Security Engineer | horizon3ai | US, Remote |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/horizon3ai/da9f0a96-7c11-40ed-b5fd-18af58d734e9) |
 | Software Engineer, Core Infrastructure and Operations Platform | Genesis AI | San Carlos, CA |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/genesis/d0bb483d-e0ed-4fee-8b54-b1694e4391c4) |
 | Senior IT & Security Operations Engineer | floatme | Austin, TX |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/FloatMe/208d0e0e-9eda-4e68-b9fd-0d29706e8435) |
-| Senior Software Engineer - Cloud Operator | clickhouse | United States | $155k-260k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/clickhouse/ae1fb5e8-3557-40c1-b850-681a679601c6) |
-| Senior Member of Technical Staff, Full Stack | clera | San Francisco | $200k-300k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/Clera/062f3969-b815-4c9a-b7ec-73b4ad477b81) |
-| Platform Engineer (Kubernetes) | clera | San Francisco | $180k-210k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/Clera/6272ab62-dd07-4d2e-a92e-96d4659e1b9d) |
-| Staff Software Engineer | AECOM | Los Angeles, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164621159) |
-| Staff Software Engineer, Service Tools | Airbnb | USA |  | 2026-12-01 | [Apply](https://careers.airbnb.com/positions/8431720?gh_jid=8431720) |
-| Senior Cloud Network and Security Engineer | AIRCommunities | Denver, CO, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AIRCommunities/744000164618649) |
-| Software Engineer, AI Perception | agilityrobotics | Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA) |  | 2026-12-01 | [Apply](https://www.agilityrobotics.com/about/job-post?gh_jid=6236372004) |
-| Senior Software Engineer, Fullstack (Capital Orchestration) | Affirm | Remote US |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208580003) |
-| Senior Software Engineer (Java) - Credit Card Payments | Adyen | Chicago |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8430913) |
-| Senior Software Engineer (Merchant & Partner Solutions) | zipcolimited | United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/zipcolimited/jobs/4731629006) |
-| Senior Software Engineering Manager | tulip | Somerville, MA |  | 2026-12-01 | [Apply](https://tulip.co/careers/job-posting/?gh_jid=8220886003) |
-| Contract - Principal Engineer, Salesforce Apps | trussworksinc | United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/trussworksinc/jobs/4525951009) |
-| IT Support Engineer | tripactions | New York, NY |  | 2026-12-01 | [Apply](https://navan.com/careers/openings?gh_jid=8397307) |
-| Junior Software Engineer | sparksoftcorporation | Columbia, Maryland - Hybrid |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007) |
-| Software Engineer | schonfeld | Miami, Florida, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8430252) |
-| Senior Android Engineer | ondofinance | Remote (US) |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/ondofinance/jobs/4527030009) |
-| Staff Software Engineer | Okta | Bellevue, WA, United States |  | 2026-12-01 | [Apply](https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934) |
-| Gen AI Developer - W2 Position | Syncreon Consulting | Plano, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SyncreonConsulting/744000164579932) |
-| Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full time) | Syncreon Consulting | New York, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SyncreonConsulting/744000164582650) |
-| Window System Administrator (EMM/Knox Admin) | Syncreon Consulting | Plano, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SyncreonConsulting/744000164584669) |
-| Oracle PL/SQL Developer | itero-group | Harrisburg, PA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/itero-group/jobs/5497521008) |
-| Chief Information Security Officer | ians | 125 High Street, Boston, MA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/ians/jobs/5311935007) |
-| Junior Full Stack Developer | gruve | USA (Remote) |  | 2026-12-01 | [Apply](https://gruve.ai/careers/?gh_jid=5496553008) |
-| Senior Security Engineer | googlefiber | Remote |  | 2026-12-01 | [Apply](https://fiber.google.com/careers/job/?gh_jid=6270117004) |
-| Associate Principal Engineer - .NET Full Stack Developer | Nagarro | Grand Prairie, Texas, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Nagarro1/744000164561017) |
-| #106 - Backend Software Engineer - Java/Kotlin, AWS & GraphQL | Lifted Solutions | Geta, AX |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017154356) |
 <!-- JOBS_TABLE_END -->
 
 <details>
