@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>27,279</h3><sub>open tech and software jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>27,965</h3><sub>open tech and software jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 04:18 UTC</sub>
+<sub>Snapshot 2026-12-02 08:18 UTC</sub>
 
 </div>
 
@@ -50,12 +50,13 @@ For software engineers, IT specialists, and security professionals, this list is
 
 ## Open jobs
 
-**27,279 open tech and software jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 04:18 UTC.** Apply links go to the employer's career page or hiring system.
+**27,965 open tech and software jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 08:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Full Stack Software Engineer | rgi | Herndon, VA | $115k-195k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/rgi/6e6df30d-cfb1-4996-b658-91eb4252e839) |
+| Senior Software Engineer, Salesforce | fictiv | Oakland, CA Office |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8906050002) |
+| Senior Software Engineer, NetSuite | fictiv | Oakland, CA Office |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8906016002) |
 | Senior Contentful Website Developer | Trupanion | Seattle, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Trupanion1/744000164688644) |
 | Embedded Software Engineering Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668489) |
 | Software Engineering Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668929) |
@@ -71,17 +72,15 @@ For software engineers, IT specialists, and security professionals, this list is
 | Security Operations Analyst | Cerebras | Sunnyvale, CA | $110.5k-139.75k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/cerebras/197ab2bf-2079-4487-aacb-9ebca2848318) |
 | Physical Security Operations Lead | Cerebras | Sunnyvale, CA | $144.5k-182.75k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/cerebras/ecdcc8a6-5b2c-4733-bb14-08e8b704d7cc) |
 | IT Support Analyst | apex-technology-inc | Los Angeles | $85k-105k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/ac2f2a43-1573-47ba-aef8-b34e37c1f5d7) |
+| IT Technician II | Barlean's Organic Oils, LLC | Ferndale, WA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702975) |
+| IT Technician | ADP employer 2ca8640b | Orchard Park, NY, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ca8640b-b391-4461-8f9f-1cadbfceedda&ccId=19000101_000001&jobId=557722&lang=en_US&source=CC2) |
+| Senior Web Developer | CesiumAstro | Austin, TX |  | 2026-12-01 | [Apply](https://jobs.lever.co/CesiumAstro/58ae465c-45dc-4292-94e3-1b3e5388a3c2) |
+| Security Engineer - Incident Management | Spotify | New York, NY |  | 2026-12-01 | [Apply](https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86) |
+| Flight Software Engineer | momentus | San Jose, CA, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/momentus/jobs/6277107004) |
 | Senior Software Engineer (Contingent) | Mile Two, LLC | Dayton, OH |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698417) |
-| Software and Web Developer | InterImage | Columbia, Maryland, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/4F232BCE41) |
-| Information System Security Engineer | InterImage | Springfield, Virginia, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/77BB1C64E0) |
-| Information Security Analyst | InterImage | Columbia, Maryland, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/67BCD25C1C) |
-| Cloud & Systems Administrator | redhorsecorp | Arlington, VA | $110k-150k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/redhorsecorp/7e29c1af-9bf0-4290-9b3e-f27c9c5b8b23) |
 | Sr. Software Engineer, Ads Serving | SpaceX | Palo Alto, CA |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/spacex/jobs/8967960002?gh_jid=8967960002) |
 | Sr. GNC Software Engineer (Starship) | SpaceX | Starbase, TX |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/spacex/jobs/8967954002?gh_jid=8967954002) |
 | Software Engineer, Ads Serving | SpaceX | Palo Alto, CA |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/spacex/jobs/8967956002?gh_jid=8967956002) |
-| Splunk Security Engineer | pt78 | Tampa, FL |  | 2026-12-01 | [Apply](https://jobs.lever.co/pt78/f926476b-766b-425f-ba5a-a5f301930767) |
-| Senior Cyber Security Engineer (Splunk) Zero Trust | pt78 | Tampa, FL |  | 2026-12-01 | [Apply](https://jobs.lever.co/pt78/39fd6aa9-4215-4daf-bc19-7b6be2b02807) |
-| Software Engineer, Agentic Discovery | octantbio | Emeryville, California, United States |  | 2026-12-01 | [Apply](https://www.octant.bio/jobs?gh_jid=6277072004) |
 | Senior Enterprise Data Governance Platform Engineer | coupang | Mountain View, USA; Seattle, USA |  | 2026-12-01 | [Apply](https://www.coupang.jobs/en/jobs/?gh_jid=8416336) |
 | Senior Systems Administrator/IT Generalist | amca | El Segundo |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/amca/jobs/4530062009) |
 | Software Engineer II, Fullstack (Zero to One Labs) | Affirm | Remote US |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8207833003) |
@@ -205,6 +204,7 @@ For software engineers, IT specialists, and security professionals, this list is
 | Junior Full Stack Developer | gruve | USA (Remote) |  | 2026-12-01 | [Apply](https://gruve.ai/careers/?gh_jid=5496553008) |
 | Senior Security Engineer | googlefiber | Remote |  | 2026-12-01 | [Apply](https://fiber.google.com/careers/job/?gh_jid=6270117004) |
 | Associate Principal Engineer - .NET Full Stack Developer | Nagarro | Grand Prairie, Texas, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Nagarro1/744000164561017) |
+| #106 - Backend Software Engineer - Java/Kotlin, AWS & GraphQL | Lifted Solutions | Geta, AX |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017154356) |
 <!-- JOBS_TABLE_END -->
 
 <details>
