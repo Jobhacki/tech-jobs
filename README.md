@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>27,988</h3><sub>open tech and software jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>28,145</h3><sub>open tech and software jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 04:19 UTC</sub>
+<sub>Snapshot 2026-12-03 08:19 UTC</sub>
 
 </div>
 
@@ -50,12 +50,13 @@ For software engineers, IT specialists, and security professionals, this list is
 
 ## Open jobs
 
-**27,988 open tech and software jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 04:19 UTC.** Apply links go to the employer's career page or hiring system.
+**28,145 open tech and software jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 08:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Principal Software Engineer | Lighthouse | Remote, Remote, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7f4d718d-fbb0-4f5f-87f5-c2c0598c7277&ccId=19000101_000001&jobId=958582&lang=en_US&source=CC2) |
+| Cybersecurity Engineer (Blue Team) | venusaero | Houston, TX |  | 2026-12-03 | [Apply](https://jobs.lever.co/venusaero/36be0d88-1273-48dd-a941-db2fbe4673ea) |
+| Senior Software Engineer, Simulation Infrastructure | Scout AI | Sunnyvale, CA | $200k-400k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/scout-ai/c007a118-5e88-49cd-ad74-dc20f90ce377) |
 | IT Support Technician - Telehealth and Remote Patient Monitoring | SaludFamilyHealthCenters | Fort Lupton, CO, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164940459) |
 | Senior Security Engineer, AI and Cloud | simspace-corporation | Remote - U.S. | $110k-170k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/simspace-corporation/5daa568c-fc30-4665-890d-1ed5c87e9d44) |
 | Software Engineering Intern - Connected Systems (May/June - December 2027) | rivianvw.tech | Irvine, California | $40-51/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6) |
@@ -68,22 +69,24 @@ For software engineers, IT specialists, and security professionals, this list is
 | Software Engineer, Data Infrastructure | datologyai | New York |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/DatologyAI/c02a6dd7-8825-4fb3-8493-d7d1b286ed69) |
 | Software Engineer, Infrastructure | datologyai | New York |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/DatologyAI/197d3889-8ef6-4cba-bb4e-42a58c3952fa) |
 | Gen AI Developer | SBT Global | Plano, TX, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017205026) |
-| Senior Web Developer - Active Secret Clearance | TOMORROW HIRE | Chantilly, Virginia, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/46CB7B1C26) |
-| Ruby on Rails Developer - Active Secret Clearance | TOMORROW HIRE | Chantilly, Virginia, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/B1E9D71401) |
-| Junior Web Developer - Active Secret Clearance | TOMORROW HIRE | Chantilly, Virginia, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/A37C1E7882) |
-| Systems Administrator | Thrive | US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/F6770238DC) |
-| Senior DevOps Software Engineer | clearedge | Jessup, MD |  | 2026-12-02 | [Apply](https://jobs.lever.co/clearedge/ed708d2d-14ee-42d7-b4dd-903674730e86) |
+| Senior Software Engineer (Remote) | ZZZ | Remote - United States, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/ziffdavis/job/oGkaBfwv) |
+| Mobile Developer II | ZZZ | Denver, CO, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/ziffdavis/job/oUwaBfwV) |
+| Senior Software Engineer, AI-Native | Vanco Payment Solutions, Inc. | Remote Worker - N/A |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4685273) |
+| Junior Systems Administrator | Kaas Wilson Architects LLC | Bloomington, MN |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705087) |
+| Manager Software Engineering | alliancedata | 5 Locations |  | 2026-12-02 | [Apply](https://alliancedata.wd5.myworkdayjobs.com/en-US/breadfinancial_us/job/Columbus-OH/Manager-Software-Engineering_R1013319-1) |
+| Embedded Software Engineer, Vehicle Software Platform | woven-by-toyota | Ann Arbor, MI |  | 2026-12-02 | [Apply](https://jobs.lever.co/woven-by-toyota/0742d839-d0c5-4d77-b42c-bd1aa4c0c051) |
+| IT Support Analyst II | windownation | Fulton, MD | $60k-70k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/windownation/7096d185-a609-4e3a-b051-d8da3cecaecd) |
+| Application Security Engineer Sr (R-00278) | truezerotech | D.C./ MD / VA |  | 2026-12-02 | [Apply](https://jobs.lever.co/truezerotech/669433e2-f968-4eba-9336-01ea06e6cdd5) |
+| Systems Administrator - Senior | Fantom | Chantilly, VA |  | 2026-12-02 | [Apply](https://jobs.lever.co/fantom-corporation/d7aba359-415d-44a1-89f7-48a1fd03a436) |
 | Full Stack Developer | trace3 | Colorado Springs, CO |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8439954) |
 | Senior Software Engineer, Audio | Stability AI | United States |  | 2026-12-02 | [Apply](https://job-boards.eu.greenhouse.io/stabilityai/jobs/5054495101) |
 | Software Engineer (Starlink Transit) | SpaceX | Redmond, WA |  | 2026-12-02 | [Apply](https://boards.greenhouse.io/spacex/jobs/8968045002?gh_jid=8968045002) |
 | Software Engineer (Starlink High-Throughput Networking) | SpaceX | Redmond, WA |  | 2026-12-02 | [Apply](https://boards.greenhouse.io/spacex/jobs/8968048002?gh_jid=8968048002) |
 | Software Engineer (Starlink Enterprise Products) | SpaceX | Redmond, WA |  | 2026-12-02 | [Apply](https://boards.greenhouse.io/spacex/jobs/8968037002?gh_jid=8968037002) |
 | Full-Stack Software Engineer, Signals | Reddit | Remote - United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
-| Senior Security Engineer | SonarSource | Austin, Texas |  | 2026-12-02 | [Apply](https://jobs.lever.co/sonarsource/2144bd94-2379-44b7-8730-842014036bf0) |
 | Software Engineer Intern, Summer 2027 | gofundme | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
 | 1214 - AWS Java Developer | gofasti | Remote |  | 2026-12-02 | [Apply](https://careers.gofasti.com/job-application/6278987004?gh_jid=6278987004) |
 | Senior Software Engineer, Developer Platform | chainguard | United States - Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/chainguard/jobs/4733549006) |
-| Front End Engineering Team Intern | diamondfoundry | Bay Area, California | $35-45/hr | 2026-12-02 | [Apply](https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85) |
 | Client Endpoint Systems Administrator | Savers / Value Village | Meridian, ID, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/savers/job/or39BfwY) |
 | Senior Software Engineer (Security) | Wikimedia Foundation | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8432041) |
 | IT Support Technician (Tier I) | whisperaero | Nashville or Crossville, TN |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/whisperaero/jobs/5499559008) |
@@ -202,9 +205,6 @@ For software engineers, IT specialists, and security professionals, this list is
 | Senior Enterprise Systems Administrator | doitintl | Remote US Central |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/doitintl/jobs/8221368003) |
 | DCGS-N Doc-as-Code Software Engineer (Job 1536) | dlhcorporation | Charleston, South Carolina |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/dlhcorporation/jobs/5303453007) |
 | Battlespace Awareness CM/ILS Computer Systems Analyst - Microsoft Power Apps De... | dlhcorporation | North Charleston, South Carolina |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/dlhcorporation/jobs/5303496007) |
-| Senior Storage Administrator (Systems Administrator – Senior) | datasystemsanalystsinc | Radford, VA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5201175008) |
-| Senior Network Administrator (ALTESS) | datasystemsanalystsinc | Radford, VA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5201199008) |
-| Senior Cybersecurity Internal Controls Administrator (ALTESS) | datasystemsanalystsinc | Radford, VA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5231722008) |
 <!-- JOBS_TABLE_END -->
 
 <details>
