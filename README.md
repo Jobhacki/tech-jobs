@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/hero-tech-jobs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/hero-tech-jobs-light.svg"><img alt="Tech and software jobs: JobHacki job list, last updated on Dec 3, 2026" src="assets/dist/hero-tech-jobs-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/hero-tech-jobs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/hero-tech-jobs-light.svg"><img alt="Tech and software jobs: JobHacki job list, last updated on Dec 4, 2026" src="assets/dist/hero-tech-jobs-dark.svg" width="100%"></picture>
 
 <a href="#open-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/btn-primary-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/btn-primary-light.svg"><img alt="See the jobs" src="assets/dist/btn-primary-dark.svg" width="340"></picture></a>
 
@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>28,276</h3><sub>open tech and software jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>28,199</h3><sub>open tech and software jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 20:18 UTC</sub>
+<sub>Snapshot 2026-12-04 00:19 UTC</sub>
 
 </div>
 
@@ -28,7 +28,7 @@
 
 **Hi, I'm Sophia, JobHacki's AI assistant. Pick a list, inspect a role, and follow its employer link.**
 
-For software engineers, IT specialists, and security professionals, this list is a fresh slice of tech and software jobs taken from employers' own hiring systems. Updated Dec 3, 2026.
+For software engineers, IT specialists, and security professionals, this list is a fresh slice of tech and software jobs taken from employers' own hiring systems. Updated Dec 4, 2026.
 
 [Back to all 12 lists](https://github.com/Jobhacki/jobs)
 
@@ -50,12 +50,55 @@ For software engineers, IT specialists, and security professionals, this list is
 
 ## Open jobs
 
-**28,276 open tech and software jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 20:18 UTC.** Apply links go to the employer's career page or hiring system.
+**28,199 open tech and software jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 00:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Helpdesk Specialist - 505745 | Delaware Nation Industries | Wright-Patterson Air Force Base, Ohio, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/04705F725B) |
+| Cloud Platform Engineer | Aprio | Atlanta, GA |  | 2026-12-03 | [Apply](https://jobs.lever.co/Aprio/48ea74cd-6530-4d08-9ca3-e6335128de09) |
+| Sr Staff Software Engineer- Go/Java (Service Platform & Orchestration) | zscaler | Santa Clara, California, USA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5113110007) |
+| Service Desk Logistics Intern | ww | United States - New York |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/ww/jobs/5498869008) |
+| Cybersecurity Operations Lead | voyagertechnologiesinc | Remote |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530709009) |
+| Collaboration Systems Administrator | upwardhealth | Remote |  | 2026-12-03 | [Apply](https://upwardhealth.com/jobs/apply/?gh_jid=4533007009) |
+| Senior Software Engineer, iOS | tubitv | San Francisco, CA (Hybrid) |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/tubitv/jobs/8444183) |
+| Sr. Manager, Information Security & Cloud Infrastructure | terrascend | Remote | $147k-165k/yr | 2026-12-03 | [Apply](https://jobs.lever.co/terrascend/b9de9881-719e-4362-9283-169c8f713947) |
+| Software Engineer, Consumer Subscriptions | SpaceX | Palo Alto, CA |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8971811002?gh_jid=8971811002) |
+| Aerospace Sr. Flight Software Engineer (Starfall) | SpaceX | Hawthorne, CA |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8971575002?gh_jid=8971575002) |
+| Aerospace Sr. Embedded C/C++ Software Engineer (Starfall) | SpaceX | Hawthorne, CA |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8971576002?gh_jid=8971576002) |
+| UI Developer | sparksoftcorporation | Remote/Hybrid if local to Maryland |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5315943007) |
+| Software Engineer, Data Platform | SoFi | Seattle, Washington |  | 2026-12-03 | [Apply](https://sofi.com/careers/job/8223788003?gh_jid=8223788003) |
+| Principal Firmware Engineer - FTL & NAND Specialization | skhynixmemorysolutionsamericainc | San Jose |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531583009) |
+| Software Engineer I | Relativity Space | Long Beach, California, United States |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002) |
+| IT Service Desk Analyst | realchemistry | Water Street - New York |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/realchemistry/jobs/5501540008) |
+| Software Engineer, Missions Software | Planet | United States, Remote |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8414742) |
+| Staff Software Engineer - Data Catalog | onetrust | Atlanta, Georgia |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/onetrust/jobs/8303520) |
+| Senior Software Engineer, OIN | Okta | Bellevue, WA, United States |  | 2026-12-03 | [Apply](https://www.okta.com/company/careers/opportunity/8440097?gh_jid=8440097) |
+| Software Engineer Intern - 2027 Summer | sonatype | Atlanta, GA - Hybrid |  | 2026-12-03 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb) |
+| Full Stack Engineer | SonarSource | Austin, Texas |  | 2026-12-03 | [Apply](https://jobs.lever.co/sonarsource/5341371c-436e-4e0e-8542-458e18ba8a5d) |
+| Senior Software Engineer | leolabsinc | Chantilly, VA / Denver, CO / Menlo Park, CA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/leolabsinc/jobs/4530026009) |
+| Senior Software Engineer | leolabsinc | Chantilly, VA / Denver, CO / Menlo Park, CA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/leolabsinc/jobs/4533006009) |
+| IT Support Technician - Telehealth and Remote Patient Monitoring | SaludFamilyHealthCenters | Fort Lupton, CO, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000165131594) |
+| Senior Software Engineer II - Data Infrastructure, Data Governance and Foundati... | Instacart | United States - Remote |  | 2026-12-03 | [Apply](https://instacart.careers/job/?gh_jid=8444149) |
+| Senior/Staff Software Engineer, Development Productivity | figureai | San Jose, CA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4733823006) |
+| Software Engineer III - Backend/Kotlin (Remote) | fanaticsfbg | Austin, TX, United States; Baltimore, MD, United States; Los Angeles,... |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4533037009) |
+| Security Engineer | wynd-labs | Remote |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/wynd-labs/7a7e2597-0457-4889-ac63-a645f9be44b4) |
+| Founding Product Security Engineer | triumph-arcade | San Francisco HQ | $200k-400k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/triumph-arcade/466c1956-8ff0-4637-bf38-8a3910bf3b0f) |
+| Security GRC Analyst | compeerfinancial | MN-Lakeville; IL-Bloomington; MN-Mankato; WI-Onalaska; Open to any Co... |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5499367008) |
+| Senior Software Engineer, Test Infrastructure | Coinbase | Remote - USA |  | 2026-12-03 | [Apply](https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406) |
+| Senior Software Engineer, Scanning Engine | coalition | Any location, United States |  | 2026-12-03 | [Apply](https://www.coalitioninc.com/job-posting?gh_jid=4760404005) |
+| Front-End Software Engineer - (Clearance Required) | bti36021 | Herndon, Virginia |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/bti36021/jobs/8442065) |
+| Senior Software Engineer, Payments | pebl | Palo Alto, CA | $160k-197k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/pebl/e8a0b219-42a3-4fcd-a9f2-7d78fa6f1cdc) |
+| Software Engineer, Trust & Safety | Notion | San Francisco, California |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0) |
+| Helpdesk Support Technician (part-time/20 hours per week) | axogen | Atlanta, Georgia, United States |  | 2026-12-03 | [Apply](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8958951002) |
+| Helpdesk Support Technician (part-time/20 hours per week) | axogen | Burleson, Texas, United States |  | 2026-12-03 | [Apply](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8958962002) |
+| Senior Software Engineer | armada | Bellevue Office, Sunset Corporate Campus |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/armada/jobs/5494776008) |
+| IT Support Engineer | Elveo | Hybrid |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/Elveo/6ad122ac-d92a-4f59-be83-082982f45ebf) |
+| Staff Security Engineer | bedrock-robotics | New York, NY |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/bedrock-robotics/837f99a6-0eaa-40b7-91e5-1c55ef197e58) |
+| Software Engineer - Customer Experience | Aurora Innovation | Dallas, TX |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e) |
+| Senior Software Engineer - Customer Experience | Aurora Innovation | Dallas, TX |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/aurora-operations-inc/1a1444e4-10a0-4e07-9937-af67471a6f79) |
+| Senior Software Developer | antithesis | Vienna, VA, USA | $120k-200k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/antithesis/fcdff5ab-5a7b-4e09-b882-58021795f779) |
+| Senior Salesforce Developer | Angi | Remote - United States |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/angi/5496803b-c513-412f-bb85-ee193431b295) |
+| Senior IT Systems Administrator | abby-care | San Francisco | $120k-155k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/abby-care/1fa986b4-80c9-439f-903e-f5a3d9a7e246) |
 | Staff IAM Security Engineer | xometry | Denver, CO |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5316033007) |
 | Staff IAM Security Engineer | xometry | North Bethesda, MD |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5316031007) |
 | Staff IAM Security Engineer | xometry | Lexington, KY |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5316032007) |
@@ -64,9 +107,6 @@ For software engineers, IT specialists, and security professionals, this list is
 | Security Engineer | vannevarlabs | Remote; Washington, District of Columbia, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/vannevarlabs/jobs/5316229007) |
 | Senior Systems Administrator | twosixtechnologies | Herndon, Virginia |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6278181004) |
 | Cybersecurity Software Engineer III | Technergetics | Utica, NY/Remote |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/technergetics/jobs/4733750006) |
-| Sr. IT Network Administrator | SpaceX | Memphis, TN |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8960466002?gh_jid=8960466002) |
-| IT Systems Administrator | SpaceX | Cape Canaveral, FL |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8970044002?gh_jid=8970044002) |
-| IT Support Technician (Logistics) | SpaceX | Palo Alto, CA |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8971351002?gh_jid=8971351002) |
 | Senior Software Engineer (GCP) | rise8 | Remote |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/rise8/jobs/5316189007) |
 | Senior Platform Engineer (GCP) | rise8 | Remote |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/rise8/jobs/5316178007) |
 | Senior Technical Support Engineer, Kubernetes & Cloud Platforms | rapidfortinc | United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/rapidfortinc/jobs/4532759009) |
@@ -160,51 +200,11 @@ For software engineers, IT specialists, and security professionals, this list is
 | Software Engineer, Data Infrastructure | datologyai | New York |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/DatologyAI/c02a6dd7-8825-4fb3-8493-d7d1b286ed69) |
 | Software Engineer, Infrastructure | datologyai | New York |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/DatologyAI/197d3889-8ef6-4cba-bb4e-42a58c3952fa) |
 | Gen AI Developer | SBT Global | Plano, TX, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017205026) |
+| IT Support Technician | Hawkins Ash CPAs | La Crosse, WI, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d3104eb7-6509-40e7-83fe-af9bb66e089c&ccId=19000101_000001&jobId=530225&lang=en_US&source=CC2) |
+| Senior Software Engineer | ECP | Chicago, Illinois, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/0B4A98B444) |
 | IT Service Desk Analyst | People Inc. | New York, NY, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/dotdash/job/oszaBfww) |
-| (1121769) Power Platform Developer | Diversified Services Network, Inc. | Alpharetta, Georgia, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/DC5C61AC71) |
-| IT HelpDesk Tier 2 - NJ | CubX Inc. | Lakewood, New Jersey, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/1C72263EF2) |
-| IT HelpDesk Tier 2 - AZ | CubX Inc. | Glendale, Arizona, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/6AA2973632) |
-| Full Stack Software Developer | CubX Inc. | Lakewood, New Jersey, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/6BB6078F9B) |
 | Staff Software Engineer | Uplight | United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/uplight/job/ogwaBfwh) |
 | Développeur logiciel embarqué – Avionique/Embedded Software Developer – Avionics | Textron | Quebec, CA, US |  | 2026-12-02 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346535&lang=en) |
-| Senior Software Engineering | Pearson | United States |  | 2026-12-02 | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/25308) |
-| Software Engineer 1/2/3/Sr | Berkshire Hathaway Energy | Omaha, NE, United States |  | 2026-12-02 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005945) |
-| Sr Software Engineer | Myriad Genetics | United States |  | 2026-12-02 | [Apply](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6447) |
-| Senior Full Stack Applications Developer | Sherwin-Williams | Cleveland, OH, United States |  | 2026-12-02 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2624563) |
-| Security Platform Engineer | Ford Motor Company | United States |  | 2026-12-02 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74662) |
-| Software Engineer, Real-Time Data and Streaming | Ford Motor Company | Redford, MI, United States |  | 2026-12-02 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73967) |
-| Principal Software Engineer, Platform (DBA) | Oracle | Austin, TX, United States |  | 2026-12-02 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352498) |
-| Senior Software Engineer (Remote) | ZZZ | Remote - United States, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/ziffdavis/job/oGkaBfwv) |
-| Mobile Developer II | ZZZ | Denver, CO, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/ziffdavis/job/oUwaBfwV) |
-| Senior Software Engineer, AI-Native | Vanco Payment Solutions, Inc. | Remote Worker - N/A |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4685273) |
-| Junior Systems Administrator | Kaas Wilson Architects LLC | Bloomington, MN |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705087) |
-| Senior DevOps Software Engineer | clearedge | Jessup, MD |  | 2026-12-02 | [Apply](https://jobs.lever.co/clearedge/ed708d2d-14ee-42d7-b4dd-903674730e86) |
-| Full Stack Developer | trace3 | Colorado Springs, CO |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8439954) |
-| Senior Software Engineer, Audio | Stability AI | United States |  | 2026-12-02 | [Apply](https://job-boards.eu.greenhouse.io/stabilityai/jobs/5054495101) |
-| Full-Stack Software Engineer, Signals | Reddit | Remote - United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
-| Software Engineer Intern, Summer 2027 | gofundme | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
-| 1214 - AWS Java Developer | gofasti | Remote |  | 2026-12-02 | [Apply](https://careers.gofasti.com/job-application/6278987004?gh_jid=6278987004) |
-| Senior Software Engineer, Developer Platform | chainguard | United States - Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/chainguard/jobs/4733549006) |
-| Front End Engineering Team Intern | diamondfoundry | Bay Area, California | $35-45/hr | 2026-12-02 | [Apply](https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85) |
-| Client Endpoint Systems Administrator | Savers / Value Village | Meridian, ID, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/savers/job/or39BfwY) |
-| Senior Software Engineer (Security) | Wikimedia Foundation | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8432041) |
-| IT Support Technician (Tier I) | whisperaero | Nashville or Crossville, TN |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/whisperaero/jobs/5499559008) |
-| Software Engineering Manager | voyagertechnologiesinc | San Diego, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4526631009) |
-| Software Engineering Manager | vectranetworks | Austin, Texas |  | 2026-12-02 | [Apply](https://www.vectra.ai/about/jobs?gh_jid=8395553) |
-| Product Security Engineer x2 | vailexa | (Remote) |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/vailexa/jobs/4531386009) |
-| Identity Security Engineer (CrowdStrike Identity Protection) | vailexa | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/vailexa/jobs/4531313009) |
-| Front-End Developer | redhorsecorp | Alexandria, VA | $130k-150k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/redhorsecorp/3d17b742-5f9e-4dd7-8816-1935c765a64d) |
-| Cybersecurity Engineer 1 | thefarmersdog | New York, New York, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/thefarmersdog/jobs/8969682002) |
-| Senior Software Engineer, Backend | textus | Denver, CO |  | 2026-12-02 | [Apply](https://boards.greenhouse.io/textus/jobs/6278434004?gh_jid=6278434004) |
-| Principal Cybersecurity Engineer | Rocket Lab Corporation | Long Beach, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8221751003) |
-| Senior Software Engineer - IAM | Roblox | San Mateo, CA, United States |  | 2026-12-02 | [Apply](https://careers.roblox.com/jobs/8265850?gh_jid=8265850) |
-| Senior Software Engineer - Publishing Platform, Payments | riotgames | Los Angeles, USA |  | 2026-12-02 | [Apply](https://www.riotgames.com/en/work-with-us/job/8375458?gh_jid=8375458) |
-| Software Engineer (202612N) | Purvis Systems | Newport, RI |  | 2026-12-02 | [Apply](https://jobs.lever.co/purvis/edddfc49-895d-4ff0-9dcd-2c02c80ee425) |
-| Java Developer | Purvis Systems | Newport, RI |  | 2026-12-02 | [Apply](https://jobs.lever.co/purvis/07e86c64-97a7-4140-928c-21936d90224a) |
-| Software Engineering Intern | Podium | Lehi, Utah |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
-| Security Engineer II | pantheon | United States (Remote) Mountain or Pacific Timezone |  | 2026-12-02 | [Apply](https://pantheon.io/about/careers/detail?gh_jid=8430513) |
-| Project Developer, Mid-Atlantic | newleafenergy | Lowell, Massachusetts, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/newleafenergy/jobs/5314532007) |
-| Project Developer, Mid-Atlantic | newleafenergy | Chicago, Illinois, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/newleafenergy/jobs/5314531007) |
 <!-- JOBS_TABLE_END -->
 
 <details>
